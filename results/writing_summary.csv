@@ -1,0 +1,91 @@
+model,subset,metric,contrast,n,a,b,delta,ci_low,ci_high,p_perm
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: old kept,mismatch - same,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: old kept,EN-KO - EN-EN,17,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: old kept,KO-EN - KO-KO,36,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: old kept,EN-RT - EN-EN,36,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: old kept,EN-KO - EN-RT,18,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: both kept,mismatch - same,41,0.878,0.8415,0.0366,-0.0854,0.1585,0.6912
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: both kept,EN-KO - EN-EN,17,0.8824,1.0,-0.1176,-0.2941,0.0,0.506
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: both kept,KO-EN - KO-KO,36,0.8611,0.7778,0.0833,-0.0833,0.25,0.5034
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: both kept,EN-RT - EN-EN,36,0.8889,0.9167,-0.0278,-0.1111,0.0556,1.0
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,gen: both kept,EN-KO - EN-RT,18,0.8889,0.8889,0.0,-0.2222,0.2222,1.0
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,probe: P(old kept),mismatch - same,41,0.9486,0.9488,-0.0002,-0.0024,0.0021,0.8722
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-KO - EN-EN,41,0.9605,0.9572,0.0033,-0.0004,0.0073,0.1133
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,probe: P(old kept),KO-EN - KO-KO,41,0.9367,0.9404,-0.0037,-0.0082,0.0004,0.098
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-RT - EN-EN,41,0.9576,0.9572,0.0004,-0.0013,0.0022,0.6155
+Qwen/Qwen2.5-1.5B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-KO - EN-RT,41,0.9605,0.9576,0.0028,-0.0004,0.0065,0.1277
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: old kept,mismatch - same,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: old kept,EN-KO - EN-EN,20,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: old kept,KO-EN - KO-KO,43,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: old kept,EN-RT - EN-EN,43,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: old kept,EN-KO - EN-RT,21,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: both kept,mismatch - same,49,0.8776,0.8571,0.0204,-0.0816,0.1327,0.8552
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: both kept,EN-KO - EN-EN,20,0.8,1.0,-0.2,-0.4,-0.05,0.121
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: both kept,KO-EN - KO-KO,43,0.8837,0.7907,0.093,-0.0465,0.2326,0.3405
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: both kept,EN-RT - EN-EN,43,0.8605,0.9302,-0.0698,-0.1628,0.0233,0.3662
+Qwen/Qwen2.5-1.5B-Instruct,all,gen: both kept,EN-KO - EN-RT,21,0.8095,0.8095,0.0,-0.2381,0.2381,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,probe: P(old kept),mismatch - same,49,0.9477,0.9483,-0.0006,-0.0027,0.0016,0.6027
+Qwen/Qwen2.5-1.5B-Instruct,all,probe: P(old kept),EN-KO - EN-EN,49,0.9593,0.9563,0.003,-0.0002,0.0063,0.0812
+Qwen/Qwen2.5-1.5B-Instruct,all,probe: P(old kept),KO-EN - KO-KO,49,0.9361,0.9403,-0.0042,-0.008,-0.0003,0.0439
+Qwen/Qwen2.5-1.5B-Instruct,all,probe: P(old kept),EN-RT - EN-EN,49,0.9569,0.9563,0.0006,-0.0012,0.0023,0.5243
+Qwen/Qwen2.5-1.5B-Instruct,all,probe: P(old kept),EN-KO - EN-RT,49,0.9593,0.9569,0.0024,-0.0004,0.0057,0.1355
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: old kept,mismatch - same,23,1.0,0.9565,0.0435,0.0,0.1304,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: old kept,EN-KO - EN-EN,11,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: old kept,KO-EN - KO-KO,20,1.0,0.95,0.05,0.0,0.15,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: old kept,EN-RT - EN-EN,14,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: old kept,EN-KO - EN-RT,11,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: both kept,mismatch - same,23,1.0,0.9565,0.0435,0.0,0.1304,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: both kept,EN-KO - EN-EN,11,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: both kept,KO-EN - KO-KO,20,1.0,0.95,0.05,0.0,0.15,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: both kept,EN-RT - EN-EN,14,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,gen: both kept,EN-KO - EN-RT,11,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,probe: P(old kept),mismatch - same,41,0.9996,0.9992,0.0003,-0.0,0.0008,0.1084
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-KO - EN-EN,41,0.9996,0.9997,-0.0,-0.0002,0.0002,0.8175
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,probe: P(old kept),KO-EN - KO-KO,41,0.9995,0.9988,0.0007,0.0001,0.0016,0.0157
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-RT - EN-EN,41,0.9998,0.9997,0.0001,0.0,0.0002,0.0185
+Qwen/Qwen2.5-3B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-KO - EN-RT,41,0.9996,0.9998,-0.0001,-0.0003,-0.0,0.0997
+Qwen/Qwen2.5-3B-Instruct,all,gen: old kept,mismatch - same,26,1.0,0.9615,0.0385,0.0,0.1154,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: old kept,EN-KO - EN-EN,14,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: old kept,KO-EN - KO-KO,23,1.0,0.9565,0.0435,0.0,0.1304,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: old kept,EN-RT - EN-EN,17,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: old kept,EN-KO - EN-RT,14,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: both kept,mismatch - same,26,1.0,0.9615,0.0385,0.0,0.1154,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: both kept,EN-KO - EN-EN,14,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: both kept,KO-EN - KO-KO,23,1.0,0.9565,0.0435,0.0,0.1304,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: both kept,EN-RT - EN-EN,17,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,gen: both kept,EN-KO - EN-RT,14,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,probe: P(old kept),mismatch - same,49,0.9996,0.9993,0.0003,-0.0,0.0007,0.0966
+Qwen/Qwen2.5-3B-Instruct,all,probe: P(old kept),EN-KO - EN-EN,49,0.9997,0.9997,-0.0,-0.0002,0.0001,0.8382
+Qwen/Qwen2.5-3B-Instruct,all,probe: P(old kept),KO-EN - KO-KO,49,0.9995,0.9989,0.0006,0.0001,0.0014,0.0115
+Qwen/Qwen2.5-3B-Instruct,all,probe: P(old kept),EN-RT - EN-EN,49,0.9998,0.9997,0.0001,0.0,0.0002,0.0183
+Qwen/Qwen2.5-3B-Instruct,all,probe: P(old kept),EN-KO - EN-RT,49,0.9997,0.9998,-0.0001,-0.0003,0.0,0.0985
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: old kept,mismatch - same,22,0.6591,0.5455,0.1136,-0.0682,0.2955,0.3709
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: old kept,EN-KO - EN-EN,6,0.5,0.5,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: old kept,KO-EN - KO-KO,16,0.6875,0.5625,0.125,-0.125,0.375,0.6212
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: old kept,EN-RT - EN-EN,16,0.4375,0.5,-0.0625,-0.25,0.125,1.0
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: old kept,EN-KO - EN-RT,8,0.5,0.375,0.125,0.0,0.375,1.0
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: both kept,mismatch - same,22,0.6591,0.5455,0.1136,-0.0682,0.2955,0.3709
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: both kept,EN-KO - EN-EN,6,0.5,0.5,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: both kept,KO-EN - KO-KO,16,0.6875,0.5625,0.125,-0.125,0.375,0.6212
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: both kept,EN-RT - EN-EN,16,0.4375,0.5,-0.0625,-0.25,0.125,1.0
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,gen: both kept,EN-KO - EN-RT,8,0.5,0.375,0.125,0.0,0.375,1.0
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,probe: P(old kept),mismatch - same,41,0.8148,0.6922,0.1227,0.0579,0.1883,0.0004
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-KO - EN-EN,41,0.8375,0.6393,0.1982,0.0964,0.305,0.0006
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,probe: P(old kept),KO-EN - KO-KO,41,0.7922,0.7451,0.0472,-0.0553,0.1428,0.3626
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-RT - EN-EN,41,0.6004,0.6393,-0.0389,-0.1425,0.0563,0.4659
+Qwen/Qwen2.5-7B-Instruct,PRIMARY: numeric,probe: P(old kept),EN-KO - EN-RT,41,0.8375,0.6004,0.2371,0.139,0.3444,0.0001
+Qwen/Qwen2.5-7B-Instruct,all,gen: old kept,mismatch - same,26,0.6731,0.5769,0.0962,-0.0962,0.2885,0.4602
+Qwen/Qwen2.5-7B-Instruct,all,gen: old kept,EN-KO - EN-EN,7,0.5714,0.5714,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-7B-Instruct,all,gen: old kept,KO-EN - KO-KO,17,0.7059,0.5882,0.1176,-0.1176,0.3529,0.6276
+Qwen/Qwen2.5-7B-Instruct,all,gen: old kept,EN-RT - EN-EN,18,0.5,0.5,0.0,-0.2222,0.2222,1.0
+Qwen/Qwen2.5-7B-Instruct,all,gen: old kept,EN-KO - EN-RT,9,0.5556,0.4444,0.1111,0.0,0.3333,1.0
+Qwen/Qwen2.5-7B-Instruct,all,gen: both kept,mismatch - same,26,0.6731,0.5769,0.0962,-0.0962,0.2885,0.4602
+Qwen/Qwen2.5-7B-Instruct,all,gen: both kept,EN-KO - EN-EN,7,0.5714,0.5714,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-7B-Instruct,all,gen: both kept,KO-EN - KO-KO,17,0.7059,0.5882,0.1176,-0.1176,0.3529,0.6276
+Qwen/Qwen2.5-7B-Instruct,all,gen: both kept,EN-RT - EN-EN,18,0.5,0.5,0.0,-0.2222,0.2222,1.0
+Qwen/Qwen2.5-7B-Instruct,all,gen: both kept,EN-KO - EN-RT,9,0.5556,0.4444,0.1111,0.0,0.3333,1.0
+Qwen/Qwen2.5-7B-Instruct,all,probe: P(old kept),mismatch - same,49,0.8317,0.7159,0.1158,0.0558,0.1765,0.0005
+Qwen/Qwen2.5-7B-Instruct,all,probe: P(old kept),EN-KO - EN-EN,49,0.8482,0.6682,0.1801,0.0843,0.2794,0.0009
+Qwen/Qwen2.5-7B-Instruct,all,probe: P(old kept),KO-EN - KO-KO,49,0.8151,0.7636,0.0515,-0.0329,0.1281,0.2433
+Qwen/Qwen2.5-7B-Instruct,all,probe: P(old kept),EN-RT - EN-EN,49,0.6254,0.6682,-0.0427,-0.1335,0.0442,0.3522
+Qwen/Qwen2.5-7B-Instruct,all,probe: P(old kept),EN-KO - EN-RT,49,0.8482,0.6254,0.2228,0.1368,0.3125,0.0001

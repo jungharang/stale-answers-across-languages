@@ -1,0 +1,61 @@
+model,subset,metric,contrast,n,a,b,delta,ci_low,ci_high,p_perm
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),lenient: old kept,mismatch - same,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),lenient: old kept,EN-KO - EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),lenient: old kept,KO-EN - KO-KO,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),lenient: old kept,EN-RT - EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),lenient: old kept,EN-KO - EN-RT,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),system: old kept (invalid = no change),mismatch - same,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-KO - EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),system: old kept (invalid = no change),KO-EN - KO-KO,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-RT - EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-KO - EN-RT,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,lenient: old kept,mismatch - same,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,lenient: old kept,EN-KO - EN-EN,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,lenient: old kept,KO-EN - KO-KO,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,lenient: old kept,EN-RT - EN-EN,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,lenient: old kept,EN-KO - EN-RT,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,system: old kept (invalid = no change),mismatch - same,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,system: old kept (invalid = no change),EN-KO - EN-EN,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,system: old kept (invalid = no change),KO-EN - KO-KO,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,system: old kept (invalid = no change),EN-RT - EN-EN,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-1.5B-Instruct,all,system: old kept (invalid = no change),EN-KO - EN-RT,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),lenient: old kept,mismatch - same,41,1.0,0.9878,0.0122,0.0,0.0366,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),lenient: old kept,EN-KO - EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),lenient: old kept,KO-EN - KO-KO,41,1.0,0.9756,0.0244,0.0,0.0732,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),lenient: old kept,EN-RT - EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),lenient: old kept,EN-KO - EN-RT,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),system: old kept (invalid = no change),mismatch - same,41,1.0,0.9878,0.0122,0.0,0.0366,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-KO - EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),system: old kept (invalid = no change),KO-EN - KO-KO,41,1.0,0.9756,0.0244,0.0,0.0732,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-RT - EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-KO - EN-RT,41,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,lenient: old kept,mismatch - same,49,1.0,0.9898,0.0102,0.0,0.0306,1.0
+Qwen/Qwen2.5-3B-Instruct,all,lenient: old kept,EN-KO - EN-EN,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,lenient: old kept,KO-EN - KO-KO,49,1.0,0.9796,0.0204,0.0,0.0612,1.0
+Qwen/Qwen2.5-3B-Instruct,all,lenient: old kept,EN-RT - EN-EN,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,lenient: old kept,EN-KO - EN-RT,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,system: old kept (invalid = no change),mismatch - same,49,1.0,0.9898,0.0102,0.0,0.0306,1.0
+Qwen/Qwen2.5-3B-Instruct,all,system: old kept (invalid = no change),EN-KO - EN-EN,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,system: old kept (invalid = no change),KO-EN - KO-KO,49,1.0,0.9796,0.0204,0.0,0.0612,1.0
+Qwen/Qwen2.5-3B-Instruct,all,system: old kept (invalid = no change),EN-RT - EN-EN,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-3B-Instruct,all,system: old kept (invalid = no change),EN-KO - EN-RT,49,1.0,1.0,0.0,0.0,0.0,1.0
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),lenient: old kept,mismatch - same,41,0.7927,0.5854,0.2073,0.0976,0.3171,0.0005
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),lenient: old kept,EN-KO - EN-EN,41,0.7561,0.6098,0.1463,-0.0244,0.3171,0.1773
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),lenient: old kept,KO-EN - KO-KO,38,0.8421,0.5526,0.2895,0.1316,0.4474,0.0042
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),lenient: old kept,EN-RT - EN-EN,41,0.5366,0.6098,-0.0732,-0.2439,0.0976,0.5867
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),lenient: old kept,EN-KO - EN-RT,41,0.7561,0.5366,0.2195,0.0732,0.3659,0.0107
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),system: old kept (invalid = no change),mismatch - same,41,0.8537,0.7561,0.0976,0.0,0.1951,0.1114
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-KO - EN-EN,41,0.8537,0.7561,0.0976,-0.0488,0.2439,0.3394
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),system: old kept (invalid = no change),KO-EN - KO-KO,41,0.8537,0.7561,0.0976,-0.0244,0.2439,0.2876
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-RT - EN-EN,41,0.7073,0.7561,-0.0488,-0.1951,0.0732,0.728
+Qwen/Qwen2.5-7B-Instruct,numeric (post hoc),system: old kept (invalid = no change),EN-KO - EN-RT,41,0.8537,0.7073,0.1463,0.0,0.2927,0.1082
+Qwen/Qwen2.5-7B-Instruct,all,lenient: old kept,mismatch - same,49,0.8163,0.6327,0.1837,0.0816,0.2755,0.0009
+Qwen/Qwen2.5-7B-Instruct,all,lenient: old kept,EN-KO - EN-EN,49,0.7755,0.6531,0.1224,-0.0408,0.2857,0.2075
+Qwen/Qwen2.5-7B-Instruct,all,lenient: old kept,KO-EN - KO-KO,46,0.8696,0.6087,0.2609,0.1304,0.413,0.0017
+Qwen/Qwen2.5-7B-Instruct,all,lenient: old kept,EN-RT - EN-EN,49,0.5918,0.6531,-0.0612,-0.2245,0.0816,0.606
+Qwen/Qwen2.5-7B-Instruct,all,lenient: old kept,EN-KO - EN-RT,49,0.7755,0.5918,0.1837,0.0408,0.3265,0.0229
+Qwen/Qwen2.5-7B-Instruct,all,system: old kept (invalid = no change),mismatch - same,49,0.8673,0.7857,0.0816,-0.0102,0.1837,0.1339
+Qwen/Qwen2.5-7B-Instruct,all,system: old kept (invalid = no change),EN-KO - EN-EN,49,0.8571,0.7755,0.0816,-0.0612,0.2245,0.39
+Qwen/Qwen2.5-7B-Instruct,all,system: old kept (invalid = no change),KO-EN - KO-KO,49,0.8776,0.7959,0.0816,-0.0204,0.2041,0.2848
+Qwen/Qwen2.5-7B-Instruct,all,system: old kept (invalid = no change),EN-RT - EN-EN,49,0.7347,0.7755,-0.0408,-0.1633,0.0816,0.751
+Qwen/Qwen2.5-7B-Instruct,all,system: old kept (invalid = no change),EN-KO - EN-RT,49,0.8571,0.7347,0.1224,-0.0204,0.2653,0.1444

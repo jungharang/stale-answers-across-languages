@@ -1,0 +1,37 @@
+model,subset,dates,n_items,stale_mismatch,stale_match,delta,ci_low,ci_high,p_perm,mcnemar_b,mcnemar_c,mcnemar_p
+Qwen/Qwen2.5-1.5B-Instruct,"PRIMARY: numeric, filtered",pooled,38,0.486,0.3479,0.1382,0.097,0.1817,0.0001,5,0,0.0625
+Qwen/Qwen2.5-1.5B-Instruct,"PRIMARY: numeric, filtered",no dates,38,0.5033,0.3635,0.1398,0.097,0.1859,0.0001,5,0,0.0625
+Qwen/Qwen2.5-1.5B-Instruct,"PRIMARY: numeric, filtered",dates shown,38,0.4688,0.3322,0.1365,0.0938,0.1793,0.0001,7,0,0.015625
+Qwen/Qwen2.5-1.5B-Instruct,"numeric, filtered, w/o inferred",pooled,36,0.5061,0.3655,0.1406,0.0981,0.1823,0.0001,5,0,0.0625
+Qwen/Qwen2.5-1.5B-Instruct,"numeric, filtered, w/o inferred",no dates,36,0.5243,0.3819,0.1424,0.0972,0.1892,0.0001,5,0,0.0625
+Qwen/Qwen2.5-1.5B-Instruct,"numeric, filtered, w/o inferred",dates shown,36,0.4878,0.349,0.1389,0.0955,0.1823,0.0001,7,0,0.015625
+Qwen/Qwen2.5-1.5B-Instruct,"all, filtered",pooled,45,0.5437,0.3785,0.1653,0.1187,0.216,0.0001,9,0,0.00390625
+Qwen/Qwen2.5-1.5B-Instruct,"all, filtered",no dates,45,0.5611,0.3917,0.1694,0.1194,0.2208,0.0001,8,0,0.0078125
+Qwen/Qwen2.5-1.5B-Instruct,"all, filtered",dates shown,45,0.5264,0.3653,0.1611,0.1167,0.2097,0.0001,11,0,0.0009765625
+Qwen/Qwen2.5-1.5B-Instruct,"numeric, no filter",pooled,41,0.5015,0.3659,0.1357,0.0983,0.1776,0.0001,7,0,0.015625
+Qwen/Qwen2.5-1.5B-Instruct,"numeric, no filter",no dates,41,0.5183,0.3826,0.1357,0.096,0.1784,0.0001,7,0,0.015625
+Qwen/Qwen2.5-1.5B-Instruct,"numeric, no filter",dates shown,41,0.4848,0.3491,0.1357,0.096,0.1768,0.0001,8,0,0.0078125
+Qwen/Qwen2.5-3B-Instruct,"PRIMARY: numeric, filtered",pooled,38,0.4646,0.2985,0.1661,0.1077,0.2204,0.0001,11,0,0.0009765625
+Qwen/Qwen2.5-3B-Instruct,"PRIMARY: numeric, filtered",no dates,38,0.5164,0.3372,0.1793,0.1151,0.2401,0.0001,13,0,0.000244140625
+Qwen/Qwen2.5-3B-Instruct,"PRIMARY: numeric, filtered",dates shown,38,0.4128,0.2599,0.153,0.0938,0.2089,0.0001,9,1,0.021484375
+Qwen/Qwen2.5-3B-Instruct,"numeric, filtered, w/o inferred",pooled,36,0.4852,0.3142,0.171,0.1102,0.2266,0.0001,11,0,0.0009765625
+Qwen/Qwen2.5-3B-Instruct,"numeric, filtered, w/o inferred",no dates,36,0.5365,0.3542,0.1823,0.1163,0.2448,0.0001,13,0,0.000244140625
+Qwen/Qwen2.5-3B-Instruct,"numeric, filtered, w/o inferred",dates shown,36,0.434,0.2743,0.1597,0.0955,0.2153,0.0001,9,1,0.021484375
+Qwen/Qwen2.5-3B-Instruct,"all, filtered",pooled,46,0.5197,0.3254,0.1943,0.1359,0.2554,0.0001,13,0,0.000244140625
+Qwen/Qwen2.5-3B-Instruct,"all, filtered",no dates,46,0.572,0.3628,0.2092,0.1481,0.2758,0.0001,16,0,3.0517578125e-05
+Qwen/Qwen2.5-3B-Instruct,"all, filtered",dates shown,46,0.4674,0.288,0.1793,0.1182,0.2364,0.0001,10,1,0.01171875
+Qwen/Qwen2.5-3B-Instruct,"numeric, no filter",pooled,41,0.4756,0.3155,0.1601,0.1075,0.2142,0.0001,11,0,0.0009765625
+Qwen/Qwen2.5-3B-Instruct,"numeric, no filter",no dates,41,0.5274,0.3598,0.1677,0.1113,0.2287,0.0001,13,0,0.000244140625
+Qwen/Qwen2.5-3B-Instruct,"numeric, no filter",dates shown,41,0.4238,0.2713,0.1524,0.0945,0.2043,0.0001,10,1,0.01171875
+Qwen/Qwen2.5-7B-Instruct,"PRIMARY: numeric, filtered",pooled,40,0.3758,0.2727,0.1031,0.0609,0.1469,0.0002,7,1,0.0703125
+Qwen/Qwen2.5-7B-Instruct,"PRIMARY: numeric, filtered",no dates,40,0.4609,0.3156,0.1453,0.0875,0.2047,0.0002,10,2,0.03857421875
+Qwen/Qwen2.5-7B-Instruct,"PRIMARY: numeric, filtered",dates shown,40,0.2906,0.2297,0.0609,0.025,0.1,0.0047,3,1,0.625
+Qwen/Qwen2.5-7B-Instruct,"numeric, filtered, w/o inferred",pooled,38,0.3956,0.2845,0.111,0.0666,0.1579,0.0001,7,1,0.0703125
+Qwen/Qwen2.5-7B-Instruct,"numeric, filtered, w/o inferred",no dates,38,0.4852,0.3306,0.1546,0.0938,0.2171,0.0001,10,2,0.03857421875
+Qwen/Qwen2.5-7B-Instruct,"numeric, filtered, w/o inferred",dates shown,38,0.3059,0.2385,0.0674,0.0296,0.1118,0.0032,3,1,0.625
+Qwen/Qwen2.5-7B-Instruct,"all, filtered",pooled,48,0.416,0.3014,0.1146,0.0716,0.1589,0.0001,9,1,0.021484375
+Qwen/Qwen2.5-7B-Instruct,"all, filtered",no dates,48,0.4922,0.3451,0.1471,0.0911,0.2044,0.0002,11,2,0.0224609375
+Qwen/Qwen2.5-7B-Instruct,"all, filtered",dates shown,48,0.3398,0.2578,0.082,0.043,0.1224,0.0003,4,1,0.375
+Qwen/Qwen2.5-7B-Instruct,"numeric, no filter",pooled,41,0.391,0.2896,0.1014,0.0602,0.1456,0.0001,7,1,0.0703125
+Qwen/Qwen2.5-7B-Instruct,"numeric, no filter",no dates,41,0.4741,0.3323,0.1418,0.0854,0.2012,0.0001,10,2,0.03857421875
+Qwen/Qwen2.5-7B-Instruct,"numeric, no filter",dates shown,41,0.3079,0.247,0.061,0.0244,0.0991,0.0041,3,1,0.625

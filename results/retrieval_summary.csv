@@ -1,0 +1,41 @@
+subset,metric,contrast,n,a,b,delta,ci_low,ci_high,p_perm
+PRIMARY: numeric,rank inversion,mismatch - same,41,0.8049,0.5976,0.2073,0.0976,0.3293,0.0018
+PRIMARY: numeric,rank inversion,EN-KO-EN - EN-EN-EN,41,0.6829,0.6341,0.0488,-0.0976,0.2195,0.7749
+PRIMARY: numeric,rank inversion,KO-EN-KO - KO-KO-KO,41,0.9268,0.561,0.3659,0.2195,0.5122,0.0001
+PRIMARY: numeric,rank inversion,round-trip - EN-EN-EN,41,0.6098,0.6341,-0.0244,-0.1707,0.122,1.0
+PRIMARY: numeric,rank inversion,EN-KO-EN - round-trip,41,0.6829,0.6098,0.0732,-0.0732,0.2195,0.5103
+PRIMARY: numeric,Recall@5 (new),mismatch - same,41,0.9878,1.0,-0.0122,-0.0366,0.0,1.0
+PRIMARY: numeric,Recall@5 (new),EN-KO-EN - EN-EN-EN,41,0.9756,1.0,-0.0244,-0.0732,0.0,1.0
+PRIMARY: numeric,Recall@5 (new),KO-EN-KO - KO-KO-KO,41,1.0,1.0,0.0,0.0,0.0,1.0
+PRIMARY: numeric,Recall@5 (new),round-trip - EN-EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+PRIMARY: numeric,Recall@5 (new),EN-KO-EN - round-trip,41,0.9756,1.0,-0.0244,-0.0732,0.0,1.0
+PRIMARY: numeric,Recall@10 (new),mismatch - same,41,1.0,1.0,0.0,0.0,0.0,1.0
+PRIMARY: numeric,Recall@10 (new),EN-KO-EN - EN-EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+PRIMARY: numeric,Recall@10 (new),KO-EN-KO - KO-KO-KO,41,1.0,1.0,0.0,0.0,0.0,1.0
+PRIMARY: numeric,Recall@10 (new),round-trip - EN-EN-EN,41,1.0,1.0,0.0,0.0,0.0,1.0
+PRIMARY: numeric,Recall@10 (new),EN-KO-EN - round-trip,41,1.0,1.0,0.0,0.0,0.0,1.0
+PRIMARY: numeric,sim(new) - sim(old),mismatch - same,41,-0.0725,-0.0219,-0.0507,-0.0604,-0.0421,0.0001
+PRIMARY: numeric,sim(new) - sim(old),EN-KO-EN - EN-EN-EN,41,-0.0595,-0.0294,-0.0301,-0.0454,-0.0152,0.001
+PRIMARY: numeric,sim(new) - sim(old),KO-EN-KO - KO-KO-KO,41,-0.0856,-0.0143,-0.0712,-0.0866,-0.056,0.0001
+PRIMARY: numeric,sim(new) - sim(old),round-trip - EN-EN-EN,41,-0.0312,-0.0294,-0.0018,-0.0112,0.0073,0.708
+PRIMARY: numeric,sim(new) - sim(old),EN-KO-EN - round-trip,41,-0.0595,-0.0312,-0.0283,-0.0424,-0.0143,0.001
+all,rank inversion,mismatch - same,49,0.7959,0.602,0.1939,0.0918,0.2959,0.0011
+all,rank inversion,EN-KO-EN - EN-EN-EN,49,0.6939,0.6327,0.0612,-0.0816,0.2041,0.5806
+all,rank inversion,KO-EN-KO - KO-KO-KO,49,0.898,0.5714,0.3265,0.2041,0.449,0.0002
+all,rank inversion,round-trip - EN-EN-EN,49,0.6327,0.6327,0.0,-0.1224,0.1224,1.0
+all,rank inversion,EN-KO-EN - round-trip,49,0.6939,0.6327,0.0612,-0.0612,0.1837,0.5053
+all,Recall@5 (new),mismatch - same,49,0.949,0.9796,-0.0306,-0.0714,0.0,0.2475
+all,Recall@5 (new),EN-KO-EN - EN-EN-EN,49,0.9388,0.9796,-0.0408,-0.102,0.0,0.4943
+all,Recall@5 (new),KO-EN-KO - KO-KO-KO,49,0.9592,0.9796,-0.0204,-0.0612,0.0,1.0
+all,Recall@5 (new),round-trip - EN-EN-EN,49,0.9796,0.9796,0.0,0.0,0.0,1.0
+all,Recall@5 (new),EN-KO-EN - round-trip,49,0.9388,0.9796,-0.0408,-0.102,0.0,0.4943
+all,Recall@10 (new),mismatch - same,49,0.9898,0.9898,0.0,0.0,0.0,1.0
+all,Recall@10 (new),EN-KO-EN - EN-EN-EN,49,0.9796,0.9796,0.0,0.0,0.0,1.0
+all,Recall@10 (new),KO-EN-KO - KO-KO-KO,49,1.0,1.0,0.0,0.0,0.0,1.0
+all,Recall@10 (new),round-trip - EN-EN-EN,49,1.0,0.9796,0.0204,0.0,0.0612,1.0
+all,Recall@10 (new),EN-KO-EN - round-trip,49,0.9796,1.0,-0.0204,-0.0612,0.0,1.0
+all,sim(new) - sim(old),mismatch - same,49,-0.0675,-0.0176,-0.05,-0.0592,-0.0415,0.0001
+all,sim(new) - sim(old),EN-KO-EN - EN-EN-EN,49,-0.0568,-0.0237,-0.0331,-0.047,-0.0187,0.0001
+all,sim(new) - sim(old),KO-EN-KO - KO-KO-KO,49,-0.0783,-0.0114,-0.0669,-0.0811,-0.0525,0.0001
+all,sim(new) - sim(old),round-trip - EN-EN-EN,49,-0.0258,-0.0237,-0.002,-0.0101,0.0062,0.6228
+all,sim(new) - sim(old),EN-KO-EN - round-trip,49,-0.0568,-0.0258,-0.031,-0.0441,-0.0186,0.0001

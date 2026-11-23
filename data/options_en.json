@@ -1,0 +1,461 @@
+{
+"6a1eabeb": {
+"kind": "numeric",
+"new": "25:50",
+"old": "27:12",
+"distractors": [
+"26:35",
+"28:40"
+]
+},
+"6aeb4375": {
+"kind": "numeric",
+"new": "4",
+"old": "3",
+"distractors": [
+"2",
+"5"
+]
+},
+"852ce960": {
+"kind": "numeric",
+"new": "$400,000",
+"old": "$350,000",
+"distractors": [
+"$375,000",
+"$450,000"
+]
+},
+"945e3d21": {
+"kind": "text",
+"new": "three times a week",
+"old": "twice a week",
+"distractors": [
+"once a week",
+"every day"
+]
+},
+"d7c942c3": {
+"kind": "yes_no",
+"new": "Yes",
+"old": "No",
+"distractors": []
+},
+"71315a70": {
+"kind": "numeric",
+"new": "10-12 hours",
+"old": "5-6 hours",
+"distractors": [
+"2-3 hours",
+"15-18 hours"
+]
+},
+"89941a93": {
+"kind": "numeric",
+"new": "4",
+"old": "3",
+"distractors": [
+"5",
+"6"
+]
+},
+"ce6d2d27": {
+"kind": "text",
+"new": "Friday",
+"old": "Thursday",
+"distractors": [
+"Tuesday",
+"Saturday"
+]
+},
+"9ea5eabc": {
+"kind": "text",
+"new": "Paris",
+"old": "Hawaii",
+"distractors": [
+"Rome",
+"Cancun"
+]
+},
+"a1eacc2a": {
+"kind": "numeric",
+"new": "7",
+"old": "4",
+"distractors": [
+"5",
+"9"
+]
+},
+"184da446": {
+"kind": "numeric",
+"new": "220",
+"old": "200",
+"distractors": [
+"180",
+"240"
+]
+},
+"4d6b87c8": {
+"kind": "numeric",
+"new": "25",
+"old": "20",
+"distractors": [
+"15",
+"30"
+]
+},
+"0f05491a": {
+"kind": "numeric",
+"new": "120",
+"old": "125",
+"distractors": [
+"100",
+"150"
+]
+},
+"08e075c7": {
+"kind": "numeric",
+"new": "9 months",
+"old": "6 months",
+"distractors": [
+"4 months",
+"12 months"
+]
+},
+"f9e8c073": {
+"kind": "numeric",
+"new": "5",
+"old": "3",
+"distractors": [
+"2",
+"7"
+]
+},
+"41698283": {
+"kind": "numeric",
+"new": "a 70-200mm zoom lens",
+"old": "a 50mm prime lens",
+"distractors": [
+"a 35mm prime lens",
+"an 85mm prime lens"
+]
+},
+"2698e78f": {
+"kind": "text",
+"new": "every week",
+"old": "every two weeks",
+"distractors": [
+"every month",
+"twice a week"
+]
+},
+"b6019101": {
+"kind": "numeric",
+"new": "5",
+"old": "4",
+"distractors": [
+"2",
+"7"
+]
+},
+"45dc21b6": {
+"kind": "numeric",
+"new": "3",
+"old": "2",
+"distractors": [
+"1",
+"5"
+]
+},
+"e493bb7c": {
+"kind": "text",
+"new": "above my bed in the bedroom",
+"old": "above the living room sofa",
+"distractors": [
+"in the hallway",
+"in my home office"
+]
+},
+"618f13b2": {
+"kind": "numeric",
+"new": "6",
+"old": "4",
+"distractors": [
+"3",
+"8"
+]
+},
+"72e3ee87": {
+"kind": "numeric",
+"new": "50",
+"old": "10",
+"distractors": [
+"25",
+"40"
+]
+},
+"01493427": {
+"kind": "numeric",
+"new": "25",
+"old": "17",
+"distractors": [
+"12",
+"30"
+]
+},
+"6a27ffc2": {
+"kind": "numeric",
+"new": "30",
+"old": "20",
+"distractors": [
+"15",
+"40"
+]
+},
+"2133c1b5": {
+"kind": "numeric",
+"new": "3 months",
+"old": "1 month",
+"distractors": [
+"6 months",
+"2 weeks"
+]
+},
+"18bc8abd": {
+"kind": "text",
+"new": "Kansas City Masterpiece",
+"old": "Sweet Baby Ray's",
+"distractors": [
+"Stubb's",
+"Bull's-Eye"
+]
+},
+"db467c8c": {
+"kind": "numeric",
+"new": "9 months",
+"old": "6 months",
+"distractors": [
+"3 months",
+"12 months"
+]
+},
+"7a87bd0c": {
+"kind": "numeric",
+"new": "4 weeks",
+"old": "3 weeks",
+"distractors": [
+"2 weeks",
+"6 weeks"
+]
+},
+"e61a7584": {
+"kind": "numeric",
+"new": "9 months",
+"old": "6 months",
+"distractors": [
+"3 months",
+"12 months"
+]
+},
+"1cea1afa": {
+"kind": "numeric",
+"new": "600",
+"old": "500",
+"distractors": [
+"400",
+"750"
+]
+},
+"ed4ddc30": {
+"kind": "numeric",
+"new": "20 dozen",
+"old": "30 dozen",
+"distractors": [
+"10 dozen",
+"25 dozen"
+]
+},
+"b01defab": {
+"kind": "yes_no",
+"new": "Yes",
+"old": "No",
+"distractors": []
+},
+"0e4e4c46": {
+"kind": "numeric",
+"new": "132 points",
+"old": "124 points",
+"distractors": [
+"118 points",
+"140 points"
+]
+},
+"4b24c848": {
+"kind": "numeric",
+"new": "5",
+"old": "3",
+"distractors": [
+"2",
+"7"
+]
+},
+"7e974930": {
+"kind": "numeric",
+"new": "$420",
+"old": "$350",
+"distractors": [
+"$300",
+"$480"
+]
+},
+"603deb26": {
+"kind": "numeric",
+"new": "10",
+"old": "5",
+"distractors": [
+"3",
+"15"
+]
+},
+"59524333": {
+"kind": "numeric",
+"new": "6:00 pm",
+"old": "7:00 pm",
+"distractors": [
+"5:00 pm",
+"8:00 pm"
+]
+},
+"5831f84d": {
+"kind": "numeric",
+"new": "15",
+"old": "10",
+"distractors": [
+"7",
+"20"
+]
+},
+"affe2881": {
+"kind": "numeric",
+"new": "32",
+"old": "27",
+"distractors": [
+"22",
+"36"
+]
+},
+"cc5ded98": {
+"kind": "numeric",
+"new": "about two hours",
+"old": "about one hour",
+"distractors": [
+"about 30 minutes",
+"about three hours"
+]
+},
+"69fee5aa": {
+"kind": "numeric",
+"new": "38",
+"old": "37",
+"distractors": [
+"35",
+"40"
+]
+},
+"7401057b": {
+"kind": "numeric",
+"new": "2",
+"old": "1",
+"distractors": [
+"3",
+"4"
+]
+},
+"cf22b7bf": {
+"kind": "numeric",
+"new": "10 pounds",
+"old": "5 pounds",
+"distractors": [
+"7 pounds",
+"15 pounds"
+]
+},
+"a2f3aa27": {
+"kind": "numeric",
+"new": "1300",
+"old": "1250",
+"distractors": [
+"1100",
+"1450"
+]
+},
+"c7dc5443": {
+"kind": "numeric",
+"new": "5-2",
+"old": "3-2",
+"distractors": [
+"4-3",
+"2-5"
+]
+},
+"06db6396": {
+"kind": "numeric",
+"new": "5",
+"old": "4",
+"distractors": [
+"3",
+"7"
+]
+},
+"3ba21379": {
+"kind": "text",
+"new": "a Ford F-150 pickup truck",
+"old": "a Ford Mustang Shelby GT350R",
+"distractors": [
+"a Chevrolet Camaro",
+"a Jeep Wrangler"
+]
+},
+"dad224aa": {
+"kind": "numeric",
+"new": "7:30 am",
+"old": "8:30 am",
+"distractors": [
+"6:30 am",
+"9:00 am"
+]
+},
+"ba61f0b9": {
+"kind": "numeric",
+"new": "6",
+"old": "5",
+"distractors": [
+"4",
+"8"
+]
+},
+"42ec0761": {
+"kind": "yes_no",
+"new": "Yes",
+"old": "No",
+"distractors": []
+},
+"26bdc477": {
+"kind": "numeric",
+"new": "5",
+"old": "3",
+"distractors": [
+"2",
+"7"
+]
+},
+"07741c45": {
+"kind": "text",
+"new": "in a shoe rack in my closet",
+"old": "under my bed",
+"distractors": [
+"in the garage",
+"by the front door"
+]
+}
+}

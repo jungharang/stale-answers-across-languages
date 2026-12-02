@@ -1,0 +1,88 @@
+% ===== Table A (replaces Table 2): main results with the question-language conditions =====
+\begin{table*}[!t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+ & \multicolumn{2}{c}{Mismatch $-$ same} & \\
+\cmidrule(lr){2-3}
+Stage (measure) & question in \emph{old} fact's language & question in \emph{new} fact's language & question old $-$ question new \\
+\midrule
+II Retrieval (rank inversion) & \textbf{+20.7} {\scriptsize[+9.8, +32.9]} & \textbf{$-$31.7} {\scriptsize[$-$41.5, $-$22.0]} & \textbf{+52.4} {\scriptsize[+40.2, +64.6]} \\
+III Reading, 1.5B (stale rate) & \textbf{+13.8} {\scriptsize[+9.7, +18.2]} & \textbf{$-$12.3} {\scriptsize[$-$17.6, $-$6.9]} & \textbf{+26.2} {\scriptsize[+19.7, +32.4]} \\
+III Reading, 3B (stale rate) & \textbf{+16.6} {\scriptsize[+10.8, +22.0]} & $-$8.3 {\scriptsize[$-$15.4, $-$2.1]} & \textbf{+24.9} {\scriptsize[+17.9, +32.3]} \\
+III Reading, 7B (stale rate) & \textbf{+10.3} {\scriptsize[+6.1, +14.7]} & \textbf{$-$7.2} {\scriptsize[$-$11.5, $-$2.9]} & \textbf{+17.5} {\scriptsize[+12.3, +22.7]} \\
+\midrule
+\multicolumn{4}{l}{\emph{Writing has no question.} Qwen2.5-7B, JSON memory list, generation ($P$(old kept), $n=41$):} \\
+\quad mismatch $-$ same: +14.6 {\scriptsize[+2.4, +26.8]}, $p$=.040 & \multicolumn{3}{l}{\EN-\KO\ $-$ \EN-RT: +19.5 {\scriptsize[+9.8, +31.7]}, $p$=.008; \quad \EN-RT $-$ \EN-\EN: $-$4.9 {\scriptsize[$-$22.0, +9.8]}, $p$=.772} \\
+\bottomrule
+\end{tabular}}
+\caption{Primary results on numeric items (percentage points; 95\% bootstrap CI). Positive values mean more stale behavior. Retrieval and reading conditions are old--new--question. ``Question in old fact's language'' is the HW2 design (\EN-\KO-\EN, \KO-\EN-\KO\ vs.\ \EN-\EN-\EN, \KO-\KO-\KO); ``question in new fact's language'' compares \EN-\KO-\KO\ and \KO-\EN-\EN\ with the same-language condition in the same question language (\KO-\KO-\KO, \EN-\EN-\EN). Reading pools both date conditions over comprehension-filtered items. Bold: $p<0.01$.}
+\label{tab:main}
+\end{table*}
+
+% ===== Table B (new): writing with the JSON memory list; probes vs. generation =====
+\begin{table*}[!t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+ & 1.5B & 3B & 7B (4-bit) \\
+\midrule
+Invalid generations, mem0 format (HW2) & 16.7\% & 55.5\% & 54.7\% \\
+Invalid generations, JSON memory list & 20.8\% & 0.0\% & 2.0\% \\
+\midrule
+\multicolumn{4}{l}{\emph{Qwen2.5-7B, JSON memory list, numeric items: mismatch $-$ same (pp)}} \\
+Measure & mismatch $-$ same & \EN-\KO\ $-$ \EN-\EN & \KO-\EN\ $-$ \KO-\KO \\
+Generation (primary) & +14.6 {\scriptsize[+2.4, +26.8]}, $p$=.040 & +14.6 {\scriptsize[$-$2.4, +31.7]}, $p$=.180 & +13.2 {\scriptsize[$-$2.6, +28.9]}, $p$=.227 \\
+Probe, text first (HW2) & +12.1 {\scriptsize[+6.3, +17.9]}, $p<$.001 & +19.3 {\scriptsize[+9.6, +29.8]}, $p<$.001 & +4.8 {\scriptsize[$-$2.9, +12.3]}, $p$=.247 \\
+Probe, event first (new) & +9.4 {\scriptsize[+3.2, +15.4]}, $p$=.006 & +16.9 {\scriptsize[+4.8, +28.6]}, $p$=.008 & +1.9 {\scriptsize[$-$7.0, +10.6]}, $p$=.673 \\
+\midrule
+\multicolumn{4}{l}{\emph{Qwen2.5-7B: agreement of each probe with valid generations (probe ``kept'' if $P$(old kept) $\geq 0.5$)}} \\
+Probe (memory format) & agreement ($\kappa$) & gen changed, probe kept & gen kept, probe changed \\
+text first (mem0 format, $n$=111) & 82.9\% (0.64) & 15 & 4 \\
+event first (mem0 format, $n$=111) & 72.1\% (0.45) & 9 & 22 \\
+text first (JSON, $n$=240) & 86.7\% (0.66) & 28 & 4 \\
+event first (JSON, $n$=240) & 73.3\% (0.46) & 12 & 52 \\
+\bottomrule
+\end{tabular}}
+\caption{Analysis I (writing) after review. The JSON memory list replaces the Python-style list in the otherwise unchanged Mem0~1.0.11 prompt. 1.5B and 3B keep the old memory in $\geq$97\% of valid generations in every condition, so no contrast is informative for them. The text-first probe copies the old memory text before the event field and leans toward ``kept''; the event-first probe leans toward ``changed''; generation lies between them.}
+\label{tab:writing2}
+\end{table*}
+
+% ===== Table C (add to Table 4/retrieval): new rows and contrasts =====
+% add to the top block of tab:retrieval (all 49 items):
+\EN-\KO-\KO & 20.4 & 98.0 & 100.0 & 1.3 & 3.2 \\
+\KO-\EN-\EN & 36.7 & 98.0 & 98.0 & 1.6 & 2.0 \\
+% add to the paired-contrast block (numeric items, n=41):
+Mismatch, question = new $-$ same & \multicolumn{2}{c}{$-$31.7 [$-$41.5, $-$22.0], $p<$.001} & & \multicolumn{2}{c}{+0.060 [+0.049, +0.071], $p<$.001} \\
+\EN-\KO-\KO\ $-$ \KO-\KO-\KO & \multicolumn{2}{c}{$-$39.0 [$-$53.7, $-$24.4], $p<$.001} & & \multicolumn{2}{c}{+0.070 [+0.056, +0.084], $p<$.001} \\
+\KO-\EN-\EN\ $-$ \EN-\EN-\EN & \multicolumn{2}{c}{$-$24.4 [$-$36.6, $-$12.2], $p$=.002} & & \multicolumn{2}{c}{+0.049 [+0.035, +0.065], $p<$.001} \\
+Question old $-$ question new & \multicolumn{2}{c}{+52.4 [+40.2, +64.6], $p<$.001} & & \multicolumn{2}{c}{$-$0.110 [$-$0.130, $-$0.093], $p<$.001} \\
+
+% ===== Table D (new): reading, question language and number-only options =====
+\begin{table*}[!t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llccc}
+\toprule
+Options & Contrast (numeric, filtered, pooled) & 1.5B & 3B & 7B (4-bit) \\
+\midrule
+In question language & Mismatch, question = old $-$ same & \textbf{+13.8} {\scriptsize[+9.7, +18.2]} & \textbf{+16.6} {\scriptsize[+10.8, +22.0]} & \textbf{+10.3} {\scriptsize[+6.1, +14.7]} \\
+ & Mismatch, question = new $-$ same & \textbf{$-$12.3} {\scriptsize[$-$17.6, $-$6.9]} & $-$8.3 {\scriptsize[$-$15.4, $-$2.1]} & \textbf{$-$7.2} {\scriptsize[$-$11.5, $-$2.9]} \\
+ & \EN-\KO-\KO\ $-$ \KO-\KO-\KO & $-$1.5 {\scriptsize[$-$9.5, +6.4]} & $-$4.6 {\scriptsize[$-$14.1, +4.3]} & $-$5.2 {\scriptsize[$-$12.0, +1.7]} \\
+ & \KO-\EN-\EN\ $-$ \EN-\EN-\EN & \textbf{$-$23.2} {\scriptsize[$-$31.4, $-$15.8]} & \textbf{$-$12.0} {\scriptsize[$-$20.2, $-$4.6]} & \textbf{$-$9.2} {\scriptsize[$-$14.7, $-$3.9]} \\
+ & Question old $-$ question new & \textbf{+26.2} {\scriptsize[+19.7, +32.4]} & \textbf{+24.9} {\scriptsize[+17.9, +32.3]} & \textbf{+17.5} {\scriptsize[+12.3, +22.7]} \\
+\addlinespace
+Numbers only & Mismatch, question = old $-$ same & \textbf{+13.7} {\scriptsize[+9.6, +17.8]} & \textbf{+15.0} {\scriptsize[+9.8, +20.4]} & \textbf{+10.1} {\scriptsize[+5.7, +14.8]} \\
+ & Mismatch, question = new $-$ same & \textbf{$-$10.2} {\scriptsize[$-$15.8, $-$4.9]} & $-$7.1 {\scriptsize[$-$14.6, $-$0.7]} & $-$5.8 {\scriptsize[$-$10.1, $-$1.7]} \\
+ & \EN-\KO-\KO\ $-$ \KO-\KO-\KO & +1.4 {\scriptsize[$-$7.6, +10.1]} & $-$2.9 {\scriptsize[$-$12.1, +5.5]} & $-$6.1 {\scriptsize[$-$12.8, +0.7]} \\
+ & \KO-\EN-\EN\ $-$ \EN-\EN-\EN & \textbf{$-$21.7} {\scriptsize[$-$30.4, $-$14.1]} & $-$11.2 {\scriptsize[$-$21.2, $-$2.5]} & $-$5.6 {\scriptsize[$-$10.3, $-$1.2]} \\
+ & Question old $-$ question new & \textbf{+23.9} {\scriptsize[+17.7, +30.6]} & \textbf{+22.1} {\scriptsize[+14.8, +30.5]} & \textbf{+16.0} {\scriptsize[+10.5, +21.9]} \\
+\bottomrule
+\end{tabular}
+\caption{Reading: stale-rate contrasts (pp, 95\% CI) with the question in the old or in the new fact's language. Numbers-only options are the same string in both languages (e.g., ``9'', ``18:00''); 39 numeric items, two with mixed units excluded. Items after the comprehension filter: 38/38/40 (question-language options), 36/35/37 (numbers only). The four HW2 conditions in the first block reuse the HW2 run; all six conditions in the second block come from the HW3 run. Bold: $p<0.01$.}
+\label{tab:reading2}
+\end{table*}

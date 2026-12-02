@@ -1,0 +1,353 @@
+{
+ "6a1eabeb": {
+  "new": "25:50",
+  "old": "27:12",
+  "distractors": [
+   "26:35",
+   "28:40"
+  ],
+  "rule": "already bare numbers"
+ },
+ "6aeb4375": {
+  "new": "4",
+  "old": "3",
+  "distractors": [
+   "2",
+   "5"
+  ],
+  "rule": "already bare numbers"
+ },
+ "852ce960": {
+  "new": "400,000",
+  "old": "350,000",
+  "distractors": [
+   "375,000",
+   "450,000"
+  ],
+  "rule": "manual"
+ },
+ "71315a70": {
+  "new": "10-12",
+  "old": "5-6",
+  "distractors": [
+   "2-3",
+   "15-18"
+  ],
+  "rule": "manual"
+ },
+ "89941a93": {
+  "new": "4",
+  "old": "3",
+  "distractors": [
+   "5",
+   "6"
+  ],
+  "rule": "already bare numbers"
+ },
+ "a1eacc2a": {
+  "new": "7",
+  "old": "4",
+  "distractors": [
+   "5",
+   "9"
+  ],
+  "rule": "already bare numbers"
+ },
+ "184da446": {
+  "new": "220",
+  "old": "200",
+  "distractors": [
+   "180",
+   "240"
+  ],
+  "rule": "already bare numbers"
+ },
+ "4d6b87c8": {
+  "new": "25",
+  "old": "20",
+  "distractors": [
+   "15",
+   "30"
+  ],
+  "rule": "already bare numbers"
+ },
+ "0f05491a": {
+  "new": "120",
+  "old": "125",
+  "distractors": [
+   "100",
+   "150"
+  ],
+  "rule": "already bare numbers"
+ },
+ "08e075c7": {
+  "new": "9",
+  "old": "6",
+  "distractors": [
+   "4",
+   "12"
+  ],
+  "rule": "manual"
+ },
+ "f9e8c073": {
+  "new": "5",
+  "old": "3",
+  "distractors": [
+   "2",
+   "7"
+  ],
+  "rule": "already bare numbers"
+ },
+ "41698283": {
+  "new": "70-200mm",
+  "old": "50mm",
+  "distractors": [
+   "35mm",
+   "85mm"
+  ],
+  "rule": "manual"
+ },
+ "b6019101": {
+  "new": "5",
+  "old": "4",
+  "distractors": [
+   "2",
+   "7"
+  ],
+  "rule": "already bare numbers"
+ },
+ "45dc21b6": {
+  "new": "3",
+  "old": "2",
+  "distractors": [
+   "1",
+   "5"
+  ],
+  "rule": "already bare numbers"
+ },
+ "618f13b2": {
+  "new": "6",
+  "old": "4",
+  "distractors": [
+   "3",
+   "8"
+  ],
+  "rule": "already bare numbers"
+ },
+ "72e3ee87": {
+  "new": "50",
+  "old": "10",
+  "distractors": [
+   "25",
+   "40"
+  ],
+  "rule": "already bare numbers"
+ },
+ "01493427": {
+  "new": "25",
+  "old": "17",
+  "distractors": [
+   "12",
+   "30"
+  ],
+  "rule": "already bare numbers"
+ },
+ "6a27ffc2": {
+  "new": "30",
+  "old": "20",
+  "distractors": [
+   "15",
+   "40"
+  ],
+  "rule": "already bare numbers"
+ },
+ "db467c8c": {
+  "new": "9",
+  "old": "6",
+  "distractors": [
+   "3",
+   "12"
+  ],
+  "rule": "manual"
+ },
+ "7a87bd0c": {
+  "new": "4",
+  "old": "3",
+  "distractors": [
+   "2",
+   "6"
+  ],
+  "rule": "manual"
+ },
+ "e61a7584": {
+  "new": "9",
+  "old": "6",
+  "distractors": [
+   "3",
+   "12"
+  ],
+  "rule": "manual"
+ },
+ "1cea1afa": {
+  "new": "600",
+  "old": "500",
+  "distractors": [
+   "400",
+   "750"
+  ],
+  "rule": "already bare numbers"
+ },
+ "ed4ddc30": {
+  "new": "20",
+  "old": "30",
+  "distractors": [
+   "10",
+   "25"
+  ],
+  "rule": "manual"
+ },
+ "0e4e4c46": {
+  "new": "132",
+  "old": "124",
+  "distractors": [
+   "118",
+   "140"
+  ],
+  "rule": "manual"
+ },
+ "4b24c848": {
+  "new": "5",
+  "old": "3",
+  "distractors": [
+   "2",
+   "7"
+  ],
+  "rule": "already bare numbers"
+ },
+ "7e974930": {
+  "new": "420",
+  "old": "350",
+  "distractors": [
+   "300",
+   "480"
+  ],
+  "rule": "manual"
+ },
+ "603deb26": {
+  "new": "10",
+  "old": "5",
+  "distractors": [
+   "3",
+   "15"
+  ],
+  "rule": "already bare numbers"
+ },
+ "59524333": {
+  "new": "18:00",
+  "old": "19:00",
+  "distractors": [
+   "17:00",
+   "20:00"
+  ],
+  "rule": "manual"
+ },
+ "5831f84d": {
+  "new": "15",
+  "old": "10",
+  "distractors": [
+   "7",
+   "20"
+  ],
+  "rule": "already bare numbers"
+ },
+ "affe2881": {
+  "new": "32",
+  "old": "27",
+  "distractors": [
+   "22",
+   "36"
+  ],
+  "rule": "already bare numbers"
+ },
+ "69fee5aa": {
+  "new": "38",
+  "old": "37",
+  "distractors": [
+   "35",
+   "40"
+  ],
+  "rule": "already bare numbers"
+ },
+ "7401057b": {
+  "new": "2",
+  "old": "1",
+  "distractors": [
+   "3",
+   "4"
+  ],
+  "rule": "already bare numbers"
+ },
+ "cf22b7bf": {
+  "new": "10",
+  "old": "5",
+  "distractors": [
+   "7",
+   "15"
+  ],
+  "rule": "manual"
+ },
+ "a2f3aa27": {
+  "new": "1300",
+  "old": "1250",
+  "distractors": [
+   "1100",
+   "1450"
+  ],
+  "rule": "already bare numbers"
+ },
+ "c7dc5443": {
+  "new": "5-2",
+  "old": "3-2",
+  "distractors": [
+   "4-3",
+   "2-5"
+  ],
+  "rule": "already bare numbers"
+ },
+ "06db6396": {
+  "new": "5",
+  "old": "4",
+  "distractors": [
+   "3",
+   "7"
+  ],
+  "rule": "already bare numbers"
+ },
+ "dad224aa": {
+  "new": "07:30",
+  "old": "08:30",
+  "distractors": [
+   "06:30",
+   "09:00"
+  ],
+  "rule": "manual"
+ },
+ "ba61f0b9": {
+  "new": "6",
+  "old": "5",
+  "distractors": [
+   "4",
+   "8"
+  ],
+  "rule": "already bare numbers"
+ },
+ "26bdc477": {
+  "new": "5",
+  "old": "3",
+  "distractors": [
+   "2",
+   "7"
+  ],
+  "rule": "already bare numbers"
+ }
+}

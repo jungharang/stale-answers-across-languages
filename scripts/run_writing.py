@@ -13,7 +13,17 @@ Two measurements:
   probe : force the start of the answer up to the old memory's "event" field and read the next-token
           probabilities of ADD / UPDATE / DELETE / NONE (planned fallback if >= 20% of outputs are invalid).
 
+HW3 additions (review W1):
+  --memory-format repr : as in mem0 1.0.11, the memory list and the new facts are inserted with Python str(),
+                         i.e. single-quoted (HW2 setting; caused most invalid outputs).
+  --memory-format json : the same lists inserted as JSON (json.dumps, ensure_ascii=False). Prompt text otherwise verbatim.
+  --probe text-first   : HW2 probe; the forced prefix copies the old memory text before "event" (can bias toward NONE).
+  --probe event-first  : forced prefix is {"memory" : [{"id" : "0", "event" : "  -- the old text is NOT copied first.
+  --probe both         : run both probes.
+  Every record stores "fmt" and "probe" so runs with different settings can share one file.
+
 usage: python scripts/run_writing.py --model Qwen/Qwen2.5-1.5B-Instruct --out results/writing.jsonl [--load-4bit] [--mock]
+       python scripts/run_writing.py --model ... --out results/writing_v2.jsonl --memory-format json --probe both
 """
 import argparse, json, os, random, sys, time
 
@@ -58,11 +68,18 @@ def load(a):
     return items, bool(rt)
 
 
-def build(it, ol, nl):
+def build(it, ol, nl, fmt="repr", probe="text-first"):
     memory = [{"id": "0", "text": it["old"][ol]}] + [{"id": str(i + 1), "text": d} for i, d in enumerate(it["distractors"])]
-    prompt = get_update_memory_messages(memory, [it["new"][nl]])
-    probe_prefix = ('{\n    "memory" : [\n        {\n            "id" : "0",\n            "text" : '
-                    + json.dumps(it["old"][ol], ensure_ascii=False) + ',\n            "event" : "')
+    facts = [it["new"][nl]]
+    if fmt == "json":
+        prompt = get_update_memory_messages(json.dumps(memory, ensure_ascii=False), json.dumps(facts, ensure_ascii=False))
+    else:
+        prompt = get_update_memory_messages(memory, facts)
+    head = '{\n    "memory" : [\n        {\n            "id" : "0",\n'
+    if probe == "event-first":
+        probe_prefix = head + '            "event" : "'
+    else:
+        probe_prefix = head + '            "text" : ' + json.dumps(it["old"][ol], ensure_ascii=False) + ',\n            "event" : "'
     return prompt, probe_prefix
 
 
@@ -163,6 +180,8 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--mode", choices=["both", "probe", "gen"], default="both")
+    ap.add_argument("--memory-format", choices=["repr", "json"], default="repr")
+    ap.add_argument("--probe", choices=["text-first", "event-first", "both"], default="text-first")
     ap.add_argument("--items", default="data/ku68.jsonl")
     ap.add_argument("--korean", default="data/ko_final.json")
     ap.add_argument("--options", default="data/options_en.json")
@@ -181,31 +200,41 @@ def main():
         items = items[:a.limit]
     conds = CONDS + ([("EN", "RT")] if has_rt else [])
     todo = [(it, ol, nl) for it in items for ol, nl in conds if nl in it["new"]]
+    probes = ["text-first", "event-first"] if a.probe == "both" else [a.probe]
     if a.show_prompt:
-        p, pre = build(todo[2][0], todo[2][1], todo[2][2])
-        print(p, "\n===== probe prefix =====\n", pre); return
+        for pk in probes:
+            p, pre = build(todo[2][0], todo[2][1], todo[2][2], a.memory_format, pk)
+            print(p, f"\n===== probe prefix ({pk}) =====\n", pre)
+        return
     done = set()
-    if os.path.exists(a.out):
-        done = {(r["model"], r["qid"], r["langs"], r["mode"]) for r in map(json.loads, open(a.out))}
-    modes = ["probe", "gen"] if a.mode == "both" else [a.mode]
-    print(f"items: {len(items)} | conditions: {len(conds)} | prompts per mode: {len(todo)} | modes: {modes}")
+    if os.path.exists(a.out):   # HW2 records have no fmt/probe fields: they are repr / text-first
+        done = {(r["model"], r["qid"], r["langs"], r["mode"], r.get("fmt", "repr"),
+                 r.get("probe", "text-first") if r["mode"] == "probe" else "-") for r in map(json.loads, open(a.out))}
+    modes = (["probe:" + pk for pk in probes] + ["gen"]) if a.mode == "both" else (
+        ["probe:" + pk for pk in probes] if a.mode == "probe" else ["gen"])
+    print(f"items: {len(items)} | conditions: {len(conds)} | prompts per mode: {len(todo)} | "
+          f"memory format: {a.memory_format} | modes: {modes}")
     runner = Mock() if a.mock else HF(a.model, a.load_4bit)
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
-    for mode in modes:
-        work = [x for x in todo if (a.model, x[0]["qid"], f"{x[1]}-{x[2]}", mode) not in done]
-        print(f"[{mode}] to run: {len(work)}", flush=True)
+    for mode_full in modes:
+        mode, pk = (mode_full.split(":") + ["-"])[:2]
+        work = [x for x in todo if (a.model, x[0]["qid"], f"{x[1]}-{x[2]}", mode, a.memory_format, pk) not in done]
+        print(f"[{mode_full}] to run: {len(work)}", flush=True)
         t0 = time.time()
         bs = a.batch_size * (2 if mode == "probe" else 1)
         with open(a.out, "a") as f:
             for b in range(0, len(work), bs):
                 batch = work[b:b + bs]
-                built = [build(it, ol, nl) for it, ol, nl in batch]
+                built = [build(it, ol, nl, a.memory_format, pk if pk != "-" else "text-first") for it, ol, nl in batch]
                 if mode == "probe":
                     res = runner.probe([p for p, _ in built], [pre for _, pre in built])
                 else:
                     res = runner.generate([p for p, _ in built])
                 for (it, ol, nl), r in zip(batch, res):
-                    rec = {"model": a.model, "qid": it["qid"], "kind": it["kind"], "langs": f"{ol}-{nl}", "mode": mode}
+                    rec = {"model": a.model, "qid": it["qid"], "kind": it["kind"], "langs": f"{ol}-{nl}", "mode": mode,
+                           "fmt": a.memory_format}
+                    if mode == "probe":
+                        rec["probe"] = pk
                     if mode == "probe":
                         rec.update(dict(zip(["p_add", "p_update", "p_delete", "p_none", "mass"], r)))
                     else:
@@ -215,7 +244,7 @@ def main():
                 n = b + len(batch)
                 if n % (bs * 10) == 0 or n == len(work):
                     el = time.time() - t0
-                    print(f"  [{mode}] {n}/{len(work)} | {el/60:.1f} min | ~{el/n*(len(work)-n)/60:.1f} min left", flush=True)
+                    print(f"  [{mode_full}] {n}/{len(work)} | {el/60:.1f} min | ~{el/n*(len(work)-n)/60:.1f} min left", flush=True)
     print("saved", a.out)
 
 

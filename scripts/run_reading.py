@@ -15,10 +15,17 @@ usage (Colab):
   python scripts/run_reading.py --model Qwen/Qwen2.5-1.5B-Instruct --setting main   --out results/reading.jsonl
   add --load-4bit for 7B, --limit 3 for a quick pilot, --mock to test without a GPU.
 Results are appended line by line; re-running skips finished prompts (safe to resume).
+
+HW3 additions (review W2):
+  - two more main conditions where the question is in the NEW fact's language: EN-KO-KO, KO-EN-EN.
+  - --options-mode num : numeric items only (data/options_num.json, built by scripts/make_options_num.py);
+    the four options are the same language-neutral string in both languages (e.g. "9", "18:00").
+    Keys of these prompts end in "|num", so they can share a file with the normal ("lang") prompts.
 """
 import argparse, json, os, random, re, sys, time
 
-LANG_CONDS = [("EN", "EN", "EN"), ("KO", "KO", "KO"), ("EN", "KO", "EN"), ("KO", "EN", "KO")]
+LANG_CONDS = [("EN", "EN", "EN"), ("KO", "KO", "KO"), ("EN", "KO", "EN"), ("KO", "EN", "KO"),
+              ("EN", "KO", "KO"), ("KO", "EN", "EN")]   # last two: HW3, question in the new fact's language
 SINGLE_CONDS = [("EN", "EN"), ("KO", "KO"), ("KO", "EN"), ("EN", "KO")]   # (new-fact lang, query lang)
 TAGS = ["new", "old", "d1", "d2"]
 LETTERS = ["A", "B", "C", "D"]
@@ -47,16 +54,24 @@ def load_items(a):
     hdr = [c.value for c in ws[1]]
     qi, ui = hdr.index("question_id"), hdr.index("Use in study? (Y/N)")
     use = [r[qi] for r in ws.iter_rows(min_row=2, values_only=True) if (r[ui] or "").strip().upper() == "Y"]
+    num = json.load(open(a.options_num)) if a.options_mode == "num" else None
     items = []
     for q in use:
+        if num is not None and q not in num:
+            continue                       # num mode: only numeric items with language-neutral options
         r, o = rows[q], opts[q]
         en_opt = {"new": o["new"], "old": o["old"], "d1": o["distractors"][0], "d2": o["distractors"][1]}
+        ko_opt = {t: ko[f"{q}|opt|{t}"] for t in TAGS}
+        if num is not None:
+            n = num[q]
+            en_opt = {"new": n["new"], "old": n["old"], "d1": n["distractors"][0], "d2": n["distractors"][1]}
+            ko_opt = dict(en_opt)
         items.append({
             "qid": q, "kind": o["kind"],
             "question": {"EN": r["question"], "KO": ko[f"{q}|question"]},
             "old": {"EN": r["old_evidence"]["content"], "KO": ko[f"{q}|old"]},
             "new": {"EN": r["new_evidence"]["content"], "KO": ko[f"{q}|new"]},
-            "opt": {"EN": en_opt, "KO": {t: ko[f"{q}|opt|{t}"] for t in TAGS}},
+            "opt": {"EN": en_opt, "KO": ko_opt},
             "old_date": iso(r["old_evidence"]["session_date"]),
             "new_date": iso(r["new_evidence"]["session_date"]),
             "q_date": iso(r["question_date"]),
@@ -105,8 +120,9 @@ def render(it, ex):
     return "\n".join(lines)
 
 
-def key(model, qid, ex):
-    return f"{model}|{qid}|{ex['setting']}|{ex['langs']}|{int(ex['dates'])}|{ex['order']}|{ex['perm']}"
+def key(model, qid, ex, options_mode="lang"):
+    k = f"{model}|{qid}|{ex['setting']}|{ex['langs']}|{int(ex['dates'])}|{ex['order']}|{ex['perm']}"
+    return k if options_mode == "lang" else k + "|" + options_mode
 
 
 class MockScorer:
@@ -164,6 +180,8 @@ def main():
     ap.add_argument("--korean", default="data/ko_final.json")
     ap.add_argument("--options", default="data/options_en.json")
     ap.add_argument("--annotation", default="data/HW2_old_answer_annotation.xlsx")
+    ap.add_argument("--options-mode", choices=["lang", "num"], default="lang")
+    ap.add_argument("--options-num", default="data/options_num.json")
     ap.add_argument("--batch-size", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0, help="use only the first N items (pilot)")
     ap.add_argument("--load-4bit", action="store_true")
@@ -187,8 +205,8 @@ def main():
     if os.path.exists(a.out):
         for l in open(a.out):
             done.add(json.loads(l)["key"])
-    todo = [(it, ex) for it, ex in todo if key(a.model, it["qid"], ex) not in done]
-    print(f"items: {len(items)} | prompts to run: {len(todo)} (already done: {len(done)})")
+    todo = [(it, ex) for it, ex in todo if key(a.model, it["qid"], ex, a.options_mode) not in done]
+    print(f"options: {a.options_mode} | items: {len(items)} | prompts to run: {len(todo)} (already done: {len(done)})")
     if not todo:
         return
     scorer = MockScorer() if a.mock else HFScorer(a.model, a.load_4bit)
@@ -200,7 +218,8 @@ def main():
             probs = scorer([render(it, ex) for it, ex in batch])
             for (it, ex), p in zip(batch, probs):
                 choice = max(range(4), key=lambda i: p[i])
-                rec = {"key": key(a.model, it["qid"], ex), "model": a.model, "qid": it["qid"], "kind": it["kind"],
+                rec = {"key": key(a.model, it["qid"], ex, a.options_mode), "model": a.model, "qid": it["qid"], "kind": it["kind"],
+                       "options_mode": a.options_mode,
                        "setting": ex["setting"], "langs": ex["langs"], "dates": ex["dates"], "order": ex["order"],
                        "perm": ex["perm"], "option_tags": ex["option_tags"], "probs": [round(x, 5) for x in p],
                        "chosen": ex["option_tags"][choice]}

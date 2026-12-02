@@ -6,12 +6,14 @@ The query is the question in the query language. Retriever: bge-m3 dense embeddi
 
 Conditions (old, new, query): EN-EN-EN, KO-KO-KO, EN-KO-EN, KO-EN-KO, and, if data/backtrans_en.json exists,
 EN-RT-EN (new fact translated EN->KO->EN; separates "translated" from "different language").
+HW3 (review W2): EN-KO-KO and KO-EN-EN, where the question is in the NEW fact's language.
 
 usage: python scripts/run_retrieval.py --out results/retrieval.jsonl [--mock]
 """
 import argparse, json, os, hashlib
 
-CONDS = [("EN", "EN", "EN"), ("KO", "KO", "KO"), ("EN", "KO", "EN"), ("KO", "EN", "KO")]
+CONDS = [("EN", "EN", "EN"), ("KO", "KO", "KO"), ("EN", "KO", "EN"), ("KO", "EN", "KO"),
+         ("EN", "KO", "KO"), ("KO", "EN", "EN")]   # last two: HW3, question in the new fact's language
 
 
 def load(a):

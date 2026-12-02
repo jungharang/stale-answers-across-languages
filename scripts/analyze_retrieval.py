@@ -4,6 +4,10 @@ Per item and condition: rank inversion = new fact ranked below the old fact; Rec
 Contrast: mismatch (EN-KO-EN, KO-EN-KO) minus same language (EN-EN-EN, KO-KO-KO), per item then averaged;
 95% CI by bootstrap over items (B=2000); p by sign-flip permutation test (10,000).
 
+HW3: if EN-KO-KO / KO-EN-EN exist (question in the NEW fact's language), also
+  "mismatch, query=new - same": (EN-KO-KO, KO-EN-EN) - (KO-KO-KO, EN-EN-EN), paired so the query language is equal
+  "query in old - query in new": (EN-KO-EN, KO-EN-KO) - (EN-KO-KO, KO-EN-EN), same facts, only the question differs
+
 usage: python analyze_retrieval.py results/retrieval.jsonl results/retrieval_summary.md
 """
 import csv, json, random, sys, collections
@@ -45,7 +49,7 @@ def contrast(rs, f, A, Bset):
 
 L = ["# Analysis II (retrieval): results", ""]
 rows = [["subset", "metric", "contrast", "n", "a", "b", "delta", "ci_low", "ci_high", "p_perm"]]
-conds = sorted({r["langs"] for r in recs}, key=lambda x: ["EN-EN-EN", "KO-KO-KO", "EN-KO-EN", "KO-EN-KO", "EN-RT-EN"].index(x))
+conds = sorted({r["langs"] for r in recs}, key=lambda x: ["EN-EN-EN", "KO-KO-KO", "EN-KO-EN", "KO-EN-KO", "EN-KO-KO", "KO-EN-EN", "EN-RT-EN"].index(x))
 L += [f"Units per haystack: {recs[0]['n_units']}", "", "| condition | rank inversion | Recall@5 | Recall@10 | mean rank (new) | mean rank (old) |", "|---|---|---|---|---|---|"]
 for c in conds:
     rs = [r for r in recs if r["langs"] == c]
@@ -55,6 +59,10 @@ L += ["", "| subset | metric | contrast | items | A | B | A - B | 95% CI | p (pe
 tests = [("mismatch - same", MISMATCH, MATCH), ("EN-KO-EN - EN-EN-EN", {"EN-KO-EN"}, {"EN-EN-EN"}), ("KO-EN-KO - KO-KO-KO", {"KO-EN-KO"}, {"KO-KO-KO"})]
 if "EN-RT-EN" in conds:
     tests += [("round-trip - EN-EN-EN", {"EN-RT-EN"}, {"EN-EN-EN"}), ("EN-KO-EN - round-trip", {"EN-KO-EN"}, {"EN-RT-EN"})]
+if "EN-KO-KO" in conds and "KO-EN-EN" in conds:
+    tests += [("mismatch, query=new - same", {"EN-KO-KO", "KO-EN-EN"}, {"KO-KO-KO", "EN-EN-EN"}),
+              ("EN-KO-KO - KO-KO-KO", {"EN-KO-KO"}, {"KO-KO-KO"}), ("KO-EN-EN - EN-EN-EN", {"KO-EN-EN"}, {"EN-EN-EN"}),
+              ("query in old - query in new", {"EN-KO-EN", "KO-EN-KO"}, {"EN-KO-KO", "KO-EN-EN"})]
 for sname, sub in [("PRIMARY: numeric", lambda r: r["kind"] == "numeric"), ("all", lambda r: True)]:
     rs = [r for r in recs if sub(r)]
     for mname, f in METRICS.items():
@@ -63,7 +71,7 @@ for sname, sub in [("PRIMARY: numeric", lambda r: r["kind"] == "numeric"), ("all
             sc = 1 if "sim" in mname else 100
             L.append(f"| {sname} | {mname} | {tname} | {n} | {sc*a:.3f} | {sc*b:.3f} | {sc*d:+.3f} | [{sc*lo:+.3f}, {sc*hi:+.3f}] | {p:.3f} |"
                      if sc == 1 else f"| {sname} | {mname} | {tname} | {n} | {a*100:.1f} | {b*100:.1f} | {d*100:+.1f} | [{lo*100:+.1f}, {hi*100:+.1f}] | {p:.3f} |")
-            rows.append([sname, mname, tname, n, round(a, 4), round(b, 4), round(d, 4), round(lo, 4), round(hi, 4), round(p, 4)])
+            rows.append([sname, mname, tname, n, round(a, 8), round(b, 8), round(d, 8), round(lo, 8), round(hi, 8), round(p, 8)])
 open(out_path, "w").write("\n".join(L) + "\n")
 with open(out_path.rsplit(".", 1)[0] + ".csv", "w", newline="") as fh:
     csv.writer(fh).writerows(rows)

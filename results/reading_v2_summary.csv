@@ -1,0 +1,166 @@
+model,options,subset,dates,contrast,n,a,b,delta,ci_low,ci_high,p_perm
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,"mismatch, query=old - same",38,0.48601974,0.34786184,0.13815789,0.09703947,0.18174342,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,"mismatch, query=new - same",38,0.22450658,0.34786184,-0.12335526,-0.17598684,-0.06907895,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,EN-KO-EN - EN-EN-EN,38,0.61513158,0.35690789,0.25822368,0.17269737,0.35361842,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,KO-EN-KO - KO-KO-KO,38,0.35690789,0.33881579,0.01809211,-0.03453947,0.07401316,0.56254375
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,EN-KO-KO - KO-KO-KO,38,0.32401316,0.33881579,-0.01480263,-0.09539474,0.06414474,0.74652535
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,KO-EN-EN - EN-EN-EN,38,0.125,0.35690789,-0.23190789,-0.31414474,-0.15789474,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,query=old - query=new,38,0.48601974,0.22450658,0.26151316,0.19736842,0.32401316,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",no dates,"mismatch, query=old - same",38,0.50328947,0.36348684,0.13980263,0.09703947,0.18585526,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",no dates,"mismatch, query=new - same",38,0.24177632,0.36348684,-0.12171053,-0.17927632,-0.06578947,0.00019998
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",dates shown,"mismatch, query=old - same",38,0.46875,0.33223684,0.13651316,0.09375,0.17927632,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"PRIMARY: numeric, filtered",dates shown,"mismatch, query=new - same",38,0.20723684,0.33223684,-0.125,-0.17927632,-0.07072368,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,"mismatch, query=old - same",37,0.49831081,0.35726351,0.1410473,0.09966216,0.18158784,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,"mismatch, query=new - same",37,0.23057432,0.35726351,-0.12668919,-0.18158784,-0.07601351,0.00019998
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,EN-KO-EN - EN-EN-EN,37,0.63006757,0.36655405,0.26351351,0.17567568,0.35304054,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,KO-EN-KO - KO-KO-KO,37,0.36655405,0.34797297,0.01858108,-0.03378378,0.07601351,0.56224378
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,EN-KO-KO - KO-KO-KO,37,0.33277027,0.34797297,-0.0152027,-0.10472973,0.06587838,0.75932407
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,KO-EN-EN - EN-EN-EN,37,0.12837838,0.36655405,-0.23817568,-0.31756757,-0.16216216,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,query=old - query=new,37,0.49831081,0.23057432,0.26773649,0.20523649,0.33192568,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",no dates,"mismatch, query=old - same",37,0.5152027,0.37331081,0.14189189,0.09797297,0.18581081,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",no dates,"mismatch, query=new - same",37,0.24831081,0.37331081,-0.125,-0.18074324,-0.07432432,0.00039996
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",dates shown,"mismatch, query=old - same",37,0.48141892,0.34121622,0.1402027,0.09628378,0.18243243,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"numeric with num options (same items as num mode), filtered",dates shown,"mismatch, query=new - same",37,0.21283784,0.34121622,-0.12837838,-0.18581081,-0.0777027,0.00019998
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",pooled,"mismatch, query=old - same",45,0.54375,0.37847222,0.16527778,0.11875,0.21597222,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",pooled,"mismatch, query=new - same",45,0.25208333,0.37847222,-0.12638889,-0.17361111,-0.07986111,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",pooled,EN-KO-EN - EN-EN-EN,45,0.65416667,0.39583333,0.25833333,0.18472222,0.34166667,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",pooled,KO-EN-KO - KO-KO-KO,45,0.43333333,0.36111111,0.07222222,0.00416667,0.14583333,0.04859514
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",pooled,EN-KO-KO - KO-KO-KO,45,0.35277778,0.36111111,-0.00833333,-0.07777778,0.05833333,0.84781522
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",pooled,KO-EN-EN - EN-EN-EN,45,0.15138889,0.39583333,-0.24444444,-0.31805556,-0.17222222,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",pooled,query=old - query=new,45,0.54375,0.25208333,0.29166667,0.22777778,0.35763889,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",no dates,"mismatch, query=old - same",45,0.56111111,0.39166667,0.16944444,0.11944444,0.22083333,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",no dates,"mismatch, query=new - same",45,0.26944444,0.39166667,-0.12222222,-0.17222222,-0.07083333,0.00019998
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",dates shown,"mismatch, query=old - same",45,0.52638889,0.36527778,0.16111111,0.11666667,0.20972222,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,lang,"all, filtered",dates shown,"mismatch, query=new - same",45,0.23472222,0.36527778,-0.13055556,-0.18194444,-0.08472222,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",pooled,"mismatch, query=old - same",36,0.48784722,0.35069444,0.13715278,0.09635417,0.17795139,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",pooled,"mismatch, query=new - same",36,0.24913194,0.35069444,-0.1015625,-0.15798611,-0.04947917,0.00049995
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",pooled,EN-KO-EN - EN-EN-EN,36,0.62673611,0.36111111,0.265625,0.18229167,0.35243056,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",pooled,KO-EN-KO - KO-KO-KO,36,0.34895833,0.34027778,0.00868056,-0.03993056,0.06423611,0.80391961
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",pooled,EN-KO-KO - KO-KO-KO,36,0.35416667,0.34027778,0.01388889,-0.07638889,0.10069444,0.7790221
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",pooled,KO-EN-EN - EN-EN-EN,36,0.14409722,0.36111111,-0.21701389,-0.30381944,-0.140625,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",pooled,query=old - query=new,36,0.48784722,0.24913194,0.23871528,0.17708333,0.30642361,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",no dates,"mismatch, query=old - same",36,0.50173611,0.37326389,0.12847222,0.08333333,0.17534722,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",no dates,"mismatch, query=new - same",36,0.26909722,0.37326389,-0.10416667,-0.16145833,-0.05034722,0.00089991
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",dates shown,"mismatch, query=old - same",36,0.47395833,0.328125,0.14583333,0.10590278,0.1875,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered",dates shown,"mismatch, query=new - same",36,0.22916667,0.328125,-0.09895833,-0.15798611,-0.04340278,0.0009999
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,"mismatch, query=old - same",34,0.51102941,0.36948529,0.14154412,0.09742647,0.18290441,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,"mismatch, query=new - same",34,0.26011029,0.36948529,-0.109375,-0.16636029,-0.05882353,0.00029997
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,EN-KO-EN - EN-EN-EN,34,0.65625,0.38235294,0.27389706,0.18933824,0.36213235,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,KO-EN-KO - KO-KO-KO,34,0.36580882,0.35661765,0.00919118,-0.04227941,0.06801471,0.80061994
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,EN-KO-KO - KO-KO-KO,34,0.36948529,0.35661765,0.01286765,-0.08455882,0.10294118,0.80831917
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,KO-EN-EN - EN-EN-EN,34,0.15073529,0.38235294,-0.23161765,-0.31801471,-0.15257353,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,query=old - query=new,34,0.51102941,0.26011029,0.25091912,0.19117647,0.31709559,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",no dates,"mismatch, query=old - same",34,0.52573529,0.39338235,0.13235294,0.08272059,0.17830882,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",no dates,"mismatch, query=new - same",34,0.28125,0.39338235,-0.11213235,-0.16911765,-0.05698529,0.00069993
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",dates shown,"mismatch, query=old - same",34,0.49632353,0.34558824,0.15073529,0.10845588,0.19117647,9.999e-05
+Qwen/Qwen2.5-1.5B-Instruct,num,"numeric (num options), filtered, w/o inferred",dates shown,"mismatch, query=new - same",34,0.23897059,0.34558824,-0.10661765,-0.16727941,-0.05330882,0.00049995
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,"mismatch, query=old - same",38,0.46463816,0.29851974,0.16611842,0.10773026,0.22039474,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,"mismatch, query=new - same",38,0.21546053,0.29851974,-0.08305921,-0.15378289,-0.02055921,0.01279872
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,EN-KO-EN - EN-EN-EN,38,0.54440789,0.30921053,0.23519737,0.13980263,0.33223684,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,KO-EN-KO - KO-KO-KO,38,0.38486842,0.28782895,0.09703947,0.00493421,0.18914474,0.05769423
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,EN-KO-KO - KO-KO-KO,38,0.24177632,0.28782895,-0.04605263,-0.14144737,0.04276316,0.35386461
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,KO-EN-EN - EN-EN-EN,38,0.18914474,0.30921053,-0.12006579,-0.20230263,-0.04605263,0.00469953
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,query=old - query=new,38,0.46463816,0.21546053,0.24917763,0.17927632,0.32319079,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",no dates,"mismatch, query=old - same",38,0.51644737,0.33717105,0.17927632,0.11513158,0.24013158,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",no dates,"mismatch, query=new - same",38,0.22861842,0.33717105,-0.10855263,-0.18092105,-0.04440789,0.00109989
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",dates shown,"mismatch, query=old - same",38,0.41282895,0.25986842,0.15296053,0.09375,0.20888158,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"PRIMARY: numeric, filtered",dates shown,"mismatch, query=new - same",38,0.20230263,0.25986842,-0.05756579,-0.12993421,0.00822368,0.11848815
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,"mismatch, query=old - same",36,0.47569444,0.30555556,0.17013889,0.11024306,0.22916667,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,"mismatch, query=new - same",36,0.21961806,0.30555556,-0.0859375,-0.15538194,-0.0234375,0.01729827
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,EN-KO-EN - EN-EN-EN,36,0.55555556,0.31597222,0.23958333,0.14409722,0.34201389,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,KO-EN-KO - KO-KO-KO,36,0.39583333,0.29513889,0.10069444,0.01041667,0.19791667,0.06309369
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,EN-KO-KO - KO-KO-KO,36,0.24131944,0.29513889,-0.05381944,-0.15277778,0.03819444,0.30146985
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,KO-EN-EN - EN-EN-EN,36,0.19791667,0.31597222,-0.11805556,-0.203125,-0.03819444,0.01029897
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,query=old - query=new,36,0.47569444,0.21961806,0.25607639,0.18663194,0.33159722,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",no dates,"mismatch, query=old - same",36,0.52777778,0.34201389,0.18576389,0.12326389,0.25173611,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",no dates,"mismatch, query=new - same",36,0.23263889,0.34201389,-0.109375,-0.18055556,-0.04513889,0.00229977
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",dates shown,"mismatch, query=old - same",36,0.42361111,0.26909722,0.15451389,0.09027778,0.21180556,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"numeric with num options (same items as num mode), filtered",dates shown,"mismatch, query=new - same",36,0.20659722,0.26909722,-0.0625,-0.13541667,0.00347222,0.10588941
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",pooled,"mismatch, query=old - same",46,0.51970109,0.32540761,0.19429348,0.13586957,0.25543478,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",pooled,"mismatch, query=new - same",46,0.24660326,0.32540761,-0.07880435,-0.14130435,-0.02173913,0.01189881
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",pooled,EN-KO-EN - EN-EN-EN,46,0.60054348,0.32608696,0.27445652,0.18342391,0.3736413,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",pooled,KO-EN-KO - KO-KO-KO,46,0.4388587,0.32472826,0.11413043,0.03125,0.19565217,0.00869913
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",pooled,EN-KO-KO - KO-KO-KO,46,0.29619565,0.32472826,-0.02853261,-0.11277174,0.05434783,0.52954705
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",pooled,KO-EN-EN - EN-EN-EN,46,0.19701087,0.32608696,-0.12907609,-0.20652174,-0.05570652,0.00079992
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",pooled,query=old - query=new,46,0.51970109,0.24660326,0.27309783,0.20584239,0.3451087,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",no dates,"mismatch, query=old - same",46,0.57201087,0.36277174,0.20923913,0.14809783,0.27581522,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",no dates,"mismatch, query=new - same",46,0.25951087,0.36277174,-0.10326087,-0.16983696,-0.04211957,0.00209979
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",dates shown,"mismatch, query=old - same",46,0.4673913,0.28804348,0.17934783,0.11820652,0.23641304,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,lang,"all, filtered",dates shown,"mismatch, query=new - same",46,0.23369565,0.28804348,-0.05434783,-0.11548913,0.00271739,0.09769023
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",pooled,"mismatch, query=old - same",35,0.4625,0.3125,0.15,0.09821429,0.20446429,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",pooled,"mismatch, query=new - same",35,0.24196429,0.3125,-0.07053571,-0.14553571,-0.00714286,0.05489451
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",pooled,EN-KO-EN - EN-EN-EN,35,0.55,0.31428571,0.23571429,0.13928571,0.3375,0.00029997
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",pooled,KO-EN-KO - KO-KO-KO,35,0.375,0.31071429,0.06428571,-0.01785714,0.14642857,0.15738426
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",pooled,EN-KO-KO - KO-KO-KO,35,0.28214286,0.31071429,-0.02857143,-0.12142857,0.05535714,0.55924408
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",pooled,KO-EN-EN - EN-EN-EN,35,0.20178571,0.31428571,-0.1125,-0.2125,-0.025,0.01929807
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",pooled,query=old - query=new,35,0.4625,0.24196429,0.22053571,0.14821429,0.30535714,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",no dates,"mismatch, query=old - same",35,0.50892857,0.35357143,0.15535714,0.09642857,0.21428571,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",no dates,"mismatch, query=new - same",35,0.25535714,0.35357143,-0.09821429,-0.17678571,-0.03214286,0.00659934
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",dates shown,"mismatch, query=old - same",35,0.41607143,0.27142857,0.14464286,0.08928571,0.2,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered",dates shown,"mismatch, query=new - same",35,0.22857143,0.27142857,-0.04285714,-0.11964286,0.02857143,0.29417058
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,"mismatch, query=old - same",33,0.48579545,0.33049242,0.15530303,0.10132576,0.20833333,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,"mismatch, query=new - same",33,0.25568182,0.33049242,-0.07481061,-0.15340909,-0.00568182,0.05549445
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,EN-KO-EN - EN-EN-EN,33,0.57765152,0.33143939,0.24621212,0.14393939,0.34848485,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,KO-EN-KO - KO-KO-KO,33,0.39393939,0.32954545,0.06439394,-0.01893939,0.15340909,0.17938206
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,EN-KO-KO - KO-KO-KO,33,0.29924242,0.32954545,-0.03030303,-0.125,0.06060606,0.56734327
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,KO-EN-EN - EN-EN-EN,33,0.21212121,0.33143939,-0.11931818,-0.22159091,-0.02651515,0.02269773
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,query=old - query=new,33,0.48579545,0.25568182,0.23011364,0.15625,0.31534091,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",no dates,"mismatch, query=old - same",33,0.53219697,0.37310606,0.15909091,0.10037879,0.21969697,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",no dates,"mismatch, query=new - same",33,0.26893939,0.37310606,-0.10416667,-0.18371212,-0.03219697,0.00759924
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",dates shown,"mismatch, query=old - same",33,0.43939394,0.28787879,0.15151515,0.09280303,0.20643939,9.999e-05
+Qwen/Qwen2.5-3B-Instruct,num,"numeric (num options), filtered, w/o inferred",dates shown,"mismatch, query=new - same",33,0.24242424,0.28787879,-0.04545455,-0.125,0.03030303,0.29857014
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,"mismatch, query=old - same",40,0.37578125,0.27265625,0.103125,0.0609375,0.146875,0.00019998
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,"mismatch, query=new - same",40,0.20078125,0.27265625,-0.071875,-0.11484375,-0.02890625,0.00349965
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,EN-KO-EN - EN-EN-EN,40,0.4484375,0.2421875,0.20625,0.1234375,0.290625,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,KO-EN-KO - KO-KO-KO,40,0.303125,0.303125,0.0,-0.0734375,0.0625,1.0
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,EN-KO-KO - KO-KO-KO,40,0.2515625,0.303125,-0.0515625,-0.1203125,0.0171875,0.15368463
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,KO-EN-EN - EN-EN-EN,40,0.15,0.2421875,-0.0921875,-0.146875,-0.0390625,0.00189981
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",pooled,query=old - query=new,40,0.37578125,0.20078125,0.175,0.1234375,0.22734375,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",no dates,"mismatch, query=old - same",40,0.4609375,0.315625,0.1453125,0.0875,0.2046875,0.00019998
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",no dates,"mismatch, query=new - same",40,0.2375,0.315625,-0.078125,-0.1375,-0.01875,0.01659834
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",dates shown,"mismatch, query=old - same",40,0.290625,0.2296875,0.0609375,0.025,0.1,0.00469953
+Qwen/Qwen2.5-7B-Instruct,lang,"PRIMARY: numeric, filtered",dates shown,"mismatch, query=new - same",40,0.1640625,0.2296875,-0.065625,-0.103125,-0.0296875,0.00159984
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,"mismatch, query=old - same",38,0.37417763,0.26891447,0.10526316,0.06085526,0.14884868,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,"mismatch, query=new - same",38,0.20065789,0.26891447,-0.06825658,-0.11513158,-0.02138158,0.0059994
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,EN-KO-EN - EN-EN-EN,38,0.44407895,0.23355263,0.21052632,0.12006579,0.29769737,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,KO-EN-KO - KO-KO-KO,38,0.30427632,0.30427632,0.0,-0.07401316,0.07072368,1.0
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,EN-KO-KO - KO-KO-KO,38,0.25,0.30427632,-0.05427632,-0.125,0.01480263,0.14558544
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,KO-EN-EN - EN-EN-EN,38,0.15131579,0.23355263,-0.08223684,-0.13651316,-0.03289474,0.0049995
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",pooled,query=old - query=new,38,0.37417763,0.20065789,0.17351974,0.11759868,0.23108553,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",no dates,"mismatch, query=old - same",38,0.46217105,0.31085526,0.15131579,0.09210526,0.21052632,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",no dates,"mismatch, query=new - same",38,0.23848684,0.31085526,-0.07236842,-0.13322368,-0.00822368,0.03019698
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",dates shown,"mismatch, query=old - same",38,0.28618421,0.22697368,0.05921053,0.01973684,0.10032895,0.00989901
+Qwen/Qwen2.5-7B-Instruct,lang,"numeric with num options (same items as num mode), filtered",dates shown,"mismatch, query=new - same",38,0.16282895,0.22697368,-0.06414474,-0.10197368,-0.02467105,0.00289971
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",pooled,"mismatch, query=old - same",48,0.41601562,0.30143229,0.11458333,0.07161458,0.15885417,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",pooled,"mismatch, query=new - same",48,0.24739583,0.30143229,-0.05403646,-0.09375,-0.01432292,0.01309869
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",pooled,EN-KO-EN - EN-EN-EN,48,0.49739583,0.2734375,0.22395833,0.14192708,0.30729167,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",pooled,KO-EN-KO - KO-KO-KO,48,0.33463542,0.32942708,0.00520833,-0.05989583,0.07161458,0.90450955
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",pooled,EN-KO-KO - KO-KO-KO,48,0.296875,0.32942708,-0.03255208,-0.09244792,0.02864583,0.33256674
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",pooled,KO-EN-EN - EN-EN-EN,48,0.19791667,0.2734375,-0.07552083,-0.12239583,-0.02734375,0.00479952
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",pooled,query=old - query=new,48,0.41601562,0.24739583,0.16861979,0.11914062,0.22070312,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",no dates,"mismatch, query=old - same",48,0.4921875,0.34505208,0.14713542,0.09114583,0.20442708,0.00019998
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",no dates,"mismatch, query=new - same",48,0.28385417,0.34505208,-0.06119792,-0.11328125,-0.00911458,0.0309969
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",dates shown,"mismatch, query=old - same",48,0.33984375,0.2578125,0.08203125,0.04296875,0.12239583,0.00029997
+Qwen/Qwen2.5-7B-Instruct,lang,"all, filtered",dates shown,"mismatch, query=new - same",48,0.2109375,0.2578125,-0.046875,-0.08333333,-0.01041667,0.01769823
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",pooled,"mismatch, query=old - same",37,0.375,0.27364865,0.10135135,0.05658784,0.14780405,0.00019998
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",pooled,"mismatch, query=new - same",37,0.21537162,0.27364865,-0.05827703,-0.10050676,-0.01689189,0.01519848
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",pooled,EN-KO-EN - EN-EN-EN,37,0.4375,0.22297297,0.21452703,0.12668919,0.30405405,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",pooled,KO-EN-KO - KO-KO-KO,37,0.3125,0.32432432,-0.01182432,-0.08783784,0.06081081,0.79772023
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",pooled,EN-KO-KO - KO-KO-KO,37,0.26351351,0.32432432,-0.06081081,-0.12837838,0.00675676,0.0919908
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",pooled,KO-EN-EN - EN-EN-EN,37,0.16722973,0.22297297,-0.05574324,-0.10304054,-0.01182432,0.03249675
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",pooled,query=old - query=new,37,0.375,0.21537162,0.15962838,0.10472973,0.21875,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",no dates,"mismatch, query=old - same",37,0.45945946,0.31756757,0.14189189,0.07601351,0.21114865,0.00019998
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",no dates,"mismatch, query=new - same",37,0.25506757,0.31756757,-0.0625,-0.11993243,-0.00506757,0.05679432
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",dates shown,"mismatch, query=old - same",37,0.29054054,0.22972973,0.06081081,0.02195946,0.10304054,0.00579942
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered",dates shown,"mismatch, query=new - same",37,0.17567568,0.22972973,-0.05405405,-0.08783784,-0.02195946,0.00409959
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,"mismatch, query=old - same",35,0.39642857,0.28660714,0.10982143,0.05892857,0.15892857,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,"mismatch, query=new - same",35,0.22767857,0.28660714,-0.05892857,-0.10357143,-0.01428571,0.0189981
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,EN-KO-EN - EN-EN-EN,35,0.4625,0.23035714,0.23214286,0.14285714,0.31785714,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,KO-EN-KO - KO-KO-KO,35,0.33035714,0.34285714,-0.0125,-0.09642857,0.06428571,0.81181882
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,EN-KO-KO - KO-KO-KO,35,0.27857143,0.34285714,-0.06428571,-0.1375,0.00535714,0.09449055
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,KO-EN-EN - EN-EN-EN,35,0.17678571,0.23035714,-0.05357143,-0.10357143,-0.00714286,0.05069493
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",pooled,query=old - query=new,35,0.39642857,0.22767857,0.16875,0.10892857,0.22946429,9.999e-05
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",no dates,"mismatch, query=old - same",35,0.48571429,0.33392857,0.15178571,0.08035714,0.22857143,0.00029997
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",no dates,"mismatch, query=new - same",35,0.26964286,0.33392857,-0.06428571,-0.12678571,0.0,0.06609339
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",dates shown,"mismatch, query=old - same",35,0.30714286,0.23928571,0.06785714,0.02678571,0.10892857,0.00269973
+Qwen/Qwen2.5-7B-Instruct,num,"numeric (num options), filtered, w/o inferred",dates shown,"mismatch, query=new - same",35,0.18571429,0.23928571,-0.05357143,-0.09107143,-0.01964286,0.00639936
